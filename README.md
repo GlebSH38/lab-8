@@ -9,7 +9,9 @@
 
 Повышенная сложность:
 4. Настроить CI GitHub Actions (pytest): workflow .github/workflows/ci.yml — на каждый push/PR в main устанавливается Poetry, ставятся зависимости, запускаются flake8 и pytest на матрице Python 3.10–3.12.
-5. Создать свой пакет и опубликовать на PyPI (TestPyPI): пакет shmakov-gleb-lab8 собран командой poetry build (sdist + wheel в dist/) и опубликован на TestPyPI командой poetry publish -r testpypi.
+5. Создать свой пакет и опубликовать на PyPI (TestPyPI): пакет shmakov-gleb-lab8 собран командой poetry build (sdist + wheel в dist/) и опубликован на TestPyPI: https://test.pypi.org/project/shmakov-gleb-lab8/
+Проверена установка из TestPyPI в чистое окружение:
+  pip install -i https://test.pypi.org/simple/ shmakov-gleb-lab8
 
 Команды:
   poetry install            — установка зависимостей
