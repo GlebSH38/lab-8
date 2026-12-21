@@ -1,0 +1,14 @@
+[flake8]
+# Средняя сложность, задание 6: настройка flake8
+max-line-length = 100
+extend-ignore = E203, W503
+exclude =
+    .git,
+    .venv,
+    __pycache__,
+    dist,
+    build
+per-file-ignores =
+    tests/*: D
+show-source = True
+statistics = True
