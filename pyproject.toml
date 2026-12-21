@@ -1,0 +1,21 @@
+[project]
+name = "shmakov-gleb-lab8"
+version = "0.1.0"
+description = "Лабораторная работа №8: класс Rectangle с property"
+authors = [
+    { name = "Шмаков Глеб Алексеевич", email = "gleb@example.com" }
+]
+readme = "PACKAGE_README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[tool.poetry]
+packages = [{ include = "lab8_geometry", from = "src" }]
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0"
+flake8 = "^7.0"
+
+[build-system]
+requires = ["poetry-core>=2.0"]
+build-backend = "poetry.core.masonry.api"
